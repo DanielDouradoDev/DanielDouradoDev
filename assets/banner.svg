@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-labelledby="title">
+  <title id="title">Daniel Dourado | Engenharia de Software na UDF</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#35453a" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="280" rx="22" fill="#111914"/>
+  <path d="M650 0h328a22 22 0 0 1 22 22v236a22 22 0 0 1-22 22H740Z" fill="url(#grid)"/>
+  <path d="m832 73-64 67 64 67m52-134 64 67-64 67" fill="none" stroke="#c1f17b" stroke-width="4"/>
+  <path d="m877 65-38 150" stroke="#769952" stroke-width="3"/>
+  <g font-family="Arial, sans-serif">
+    <text x="56" y="73" font-size="20" letter-spacing="3" fill="#c1f17b">BRASÍLIA, DF</text>
+    <text x="56" y="153" font-size="72" font-weight="700" fill="#f2f5ef">Daniel Dourado</text>
+    <text x="60" y="208" font-size="29" fill="#c7d5c1">Engenharia de Software na UDF</text>
+    <text x="60" y="246" font-size="20" fill="#c1f17b">Back-end e bancos de dados</text>
+  </g>
+</svg>
